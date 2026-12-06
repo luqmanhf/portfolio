@@ -62,7 +62,7 @@
         {
             title: 'Frontend',
             skills: [
-                'Svelte 5 / SvelteKit',
+                'SvelteKit',
                 'TypeScript',
                 'Tailwind CSS v4',
                 'Vue.js',
